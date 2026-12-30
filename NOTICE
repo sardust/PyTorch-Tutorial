@@ -1,5 +1,5 @@
 This repository is a fork of MorvanZhou/PyTorch-Tutorial.
 Upstream code remains under the MIT License. The original upstream
 license and copyright notice are preserved in LICENSE.upstream.
-MITNC-1.0 in LICENSE applies only to original modifications by sardust
-and does not relicense upstream code.
+MITNC-1.1 AND MITNA-1.0 in LICENSE apply only to original modifications by sardust
+and do not relicense upstream code.

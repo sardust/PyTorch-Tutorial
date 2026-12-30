@@ -11,6 +11,9 @@
 
 # pyTorch Tutorials
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+[![License: MITNA-1.0](https://img.shields.io/badge/license-MITNA--1.0-E11D48)](LICENSE)
+
 In these tutorials for pyTorch, we will build our first Neural Network and try to build some advanced Neural Network architectures developed recent years.
 
 Thanks for [liufuyang's](https://github.com/liufuyang) [**notebook files**](tutorial-contents-notebooks)
@@ -112,3 +115,8 @@ You can watch my [Youtube channel](https://www.youtube.com/channel/UCdyjiB5H8Pu7
          alt="Patreon"
          height=120></a>
 </div>
+
+# License
+
+Upstream code remains under the [MIT License](LICENSE.upstream).
+Original modifications by sardust are provided under [MITNC-1.1 AND MITNA-1.0](LICENSE), which apply simultaneously.
